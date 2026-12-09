@@ -1,0 +1,12 @@
+# 鉴锋 · 交易欺诈智能风控工作台 运行依赖
+# Python 3.13（3.10+ 均可）
+streamlit>=1.40
+pandas==2.2.3
+numpy>=1.26
+plotly>=5.24
+scikit-learn==1.6.1
+lightgbm==4.7.0
+joblib>=1.4
+pyarrow>=15.0
+# 可选：仅「智能问答」页接入云端 LLM 时需要；不安装则自动走本地规则问答
+openai>=1.0

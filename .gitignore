@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 原始大数据表（不纳入仓库）
+data/fraud/
+
+# 环境与系统
+.env
+.DS_Store
+*.log
+*.tmp
